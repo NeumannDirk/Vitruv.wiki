@@ -21,3 +21,4 @@ Die neu hinzugefügten Matcher in den Test-Utils wurden angelegt, da es bisher k
 * assertThat(list_1, containsAllOf(list_2)) == \forall(EObject x from list_2) \exists(EObject y from list_1) x.deeplyEquals(y)
 * assertThat(list_1, containsNoneOf(list_2)) == \forall(EObject x from list_2) \not \exists(EObject y from list_1) x.deeplyEquals(y)
 * assertThat(list_1, listContains(item)) == \exists(EObject x from list_1) x.deeplyEquals(item)
+Dabei sind containsAllOf und containsNoneOf verschiedene Arten einen EListMultipleContainmentMatcher zu erzeugen und listContains erzeugt einen EListSingleContainmentMatcher. Beide sind im gleichen Projekt zu finden und mit Kommentaren sowie einer "describeTo"-Methode ausgestattet um dem Tester beim Fehlschlagen eines Testes detailierte Informationen zur Verfügung zu stellen.
