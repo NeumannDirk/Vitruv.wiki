@@ -17,3 +17,6 @@ Zur Realisierung des PersonsFamiliesTest wurden keine weiteren Elemente hinzugef
 Bezüglich der Reactions gibt es in dieser Richtung deutlich weniger reactions im eigentlichen Sinn und dafür wesentlich komplexere routines die durchlaufen werden müssen.
 
 ## Neue Matcher
+Die neu hinzugefügten Matcher in den Test-Utils wurden angelegt, da es bisher keine Matcher gab, um eine Containment-Beziehung zwischen Listen abzubilden. Dies musste zuvor realisiert werden indem in dem Überprüfungsabschnitt eines Testes die notwendigen Schleifen selbst implementiert wurden, was die Gefahr von Logik- und Copy-Paste-Fehlern erhöht. Diese Matcher wurden hinzugefügt:
+* assertThat(list_1, containsAllOf(list_2)) == $\forall$(EObject x from list_2) \exists(EObject y from list_1) x.deeplyEquals(y)
+* assertThat(list_1, containsAllOf(list_2)) == \foreach(EObject x from list_2) \exists(EObject y from list_1) x.deeplyEquals(y)
