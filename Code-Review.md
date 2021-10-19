@@ -22,7 +22,7 @@ Bezüglich der Reactions gibt es in dieser Richtung deutlich weniger reactions i
 
 ## Neue Matcher
 Die neu hinzugefügten Matcher in den Test-Utils wurden angelegt, da es bisher keine Matcher gab, um eine Containment-Beziehung zwischen Listen abzubilden. Dies musste zuvor realisiert werden indem in dem Überprüfungsabschnitt eines Testes die notwendigen Schleifen selbst implementiert wurden, was die Gefahr von Logik- und Copy-Paste-Fehlern erhöht. Diese Matcher wurden hinzugefügt:
-* assertThat(list_1, containsAllOf(list_2)) == \forall(EObject x from list_2) \exists(EObject y from list_1) x.deeplyEquals(y)
-* assertThat(list_1, containsNoneOf(list_2)) == \forall(EObject x from list_2) \not \exists(EObject y from list_1) x.deeplyEquals(y)
-* assertThat(list_1, listContains(item)) == \exists(EObject x from list_1) x.deeplyEquals(item)
+* assertThat(list_1, containsAllOf(list_2)) == \forall(x from list_2) \exists(y from list_1) x.deeplyEquals(y)
+* assertThat(list_1, containsNoneOf(list_2)) == \forall(x from list_2) \not \exists(y from list_1) x.deeplyEquals(y)
+* assertThat(list_1, listContains(item)) == \exists(x from list_1) x.deeplyEquals(item)
 Dabei sind containsAllOf und containsNoneOf verschiedene Arten einen EListMultipleContainmentMatcher zu erzeugen und listContains erzeugt einen EListSingleContainmentMatcher. Beide sind im gleichen Projekt zu finden und mit Kommentaren sowie einer "describeTo"-Methode ausgestattet um dem Tester beim Fehlschlagen eines Testes detailierte Informationen zur Verfügung zu stellen.
