@@ -1,3 +1,6 @@
+UNDER CONSTRUCTION / IRRELEVANT
+
+
 Das Families-Persons-Beispiel besteht aus 2 separaten Metamodellen. Diese sind Abbildung X dargestellt. Sämtliche Mitglieder der verschiedenen Familien sollen im Personenregister vorhanden sein und jeder Person im Personenregister auch einer Familie zugeordnet sein. Um ein Modell zu ändern ohne sich um Konsistenzhaltung sorgen zu müssen, verwenden wir das VSUM. Wie dieses genau aussieht ist für den Nutzer irrelevant und wird daher hier nicht weiter erläutert. Um die Mechanismen der Konsistenzerhaltung jedoch überprüfen zu können wurden Testfälle eingeführt um möglichst jede valide Operation auf einem Modell in eine ebenfalls valide Operation auf dem anderen Modell zu übersetzen.
 <br><br>
 Schauen wir den einfacheren Fall - das Family-Metamodell zuerst an:
